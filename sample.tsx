@@ -2,7 +2,7 @@ import React from 'react'
 
 const q = () => {
   return (
-    <div>q</div>
+    <div>こんにちは</div>
   )
 }
 
